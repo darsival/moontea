@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moon Tea — Bubble tea, káva a potraviny · Náchod</title>
+<meta name="description" content="Moon Tea v Náchodě — obchod s bubble tea, vietnamskou kávou, bagetami a širokým sortimentem potravin. Tyršova 64, Náchod 1.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="stars" aria-hidden="true"></div>
+
+<header class="site-header" id="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand">
+      <img src="images/logo.png" alt="Moon Tea logo" class="brand-mark">
+      <span class="brand-name">Moon&nbsp;Tea</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <div class="nav-panel-head">
+        <a href="#top" class="nav-brand">
+          <img src="images/logo.png" alt="" class="brand-mark">
+          <span class="brand-name">Moon&nbsp;Tea</span>
+        </a>
+        <button class="nav-close" id="nav-close" aria-label="Zavřít menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="nav-links">
+        <a href="#menu"><span class="nav-link-num">01</span>Menu</a>
+        <a href="#gallery"><span class="nav-link-num">02</span>Galerie</a>
+        <a href="#reviews"><span class="nav-link-num">03</span>Recenze</a>
+        <a href="#visit"><span class="nav-link-num">04</span>Kde nás najdete</a>
+      </div>
+
+      <div class="nav-footer">
+        <a href="tel:+420773943883" class="btn btn-primary nav-call">Objednat po telefonu</a>
+        <div class="nav-social">
+          <a href="https://www.instagram.com/moontea_nachod" target="_blank" rel="noopener" aria-label="Moon Tea na Instagramu">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="2.5" width="19" height="19" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.facebook.com/Moonteanachod" target="_blank" rel="noopener" aria-label="Moon Tea na Facebooku">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M15 8.5h2V5h-2c-2.2 0-4 1.8-4 4v2H9v3.5h2V21h3.5v-6.5H17l.5-3.5h-3V9c0-.6.4-1 1-1z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@moon.bubble.tea.nachod" target="_blank" rel="noopener" aria-label="Moon Tea na TikToku">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M16.5 3c.4 2.2 1.8 3.6 4 3.9v2.8c-1.5 0-2.8-.4-4-1.2v6.7c0 3.2-2.3 5.5-5.5 5.5-3 0-5.5-2.3-5.5-5.5S8 9.7 11 9.7c.4 0 .8 0 1.1.1v2.9c-.3-.1-.7-.2-1.1-.2-1.5 0-2.7 1.2-2.7 2.7S9.5 18 11 18s2.8-1.1 2.8-2.9V3h2.7z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="nav-overlay" id="nav-overlay"></div>
+
+    <div class="header-actions">
+      <a href="tel:+420773943883" class="btn btn-ghost header-call">Objednat po telefonu</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Otevřít menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-moon" aria-hidden="true">
+      <svg viewBox="0 0 600 600" class="moon-svg">
+        <defs>
+          <radialGradient id="moonGlow" cx="50%" cy="45%" r="60%">
+            <stop offset="0%" stop-color="#C8E4C2"/>
+            <stop offset="55%" stop-color="#87B469"/>
+            <stop offset="100%" stop-color="#87B469" stop-opacity="0"/>
+          </radialGradient>
+          <mask id="crescentMask">
+            <rect x="0" y="0" width="600" height="600" fill="white"/>
+            <circle cx="340" cy="230" r="200" fill="black"/>
+          </mask>
+        </defs>
+        <circle cx="300" cy="300" r="260" fill="url(#moonGlow)" opacity="0.55"/>
+        <circle cx="300" cy="300" r="190" fill="#D7EED2" mask="url(#crescentMask)"/>
+      </svg>
+    </div>
+
+    <div class="wrap hero-inner">
+      <p class="eyebrow reveal">Tyršova 64 · Náchod</p>
+      <h1 class="hero-title reveal">
+        Bubble tea, káva<br><em>a potraviny pod jednou střechou.</em>
+      </h1>
+      <p class="hero-sub reveal">
+        V našem obchodě najdete nápoje, drobné občerstvení i běžné potraviny — a bubble tea je naše největší specialita. Mléčné i ovocné čaje, vietnamská káva a bagety, vše čerstvě připravené na objednávku.
+      </p>
+
+      <div class="hero-meta reveal">
+        <div class="rating-chip">
+          <span class="stars-row" aria-hidden="true">★★★★★</span>
+          <span class="rating-text"><strong>5,0</strong> · 14 recenzí</span>
+        </div>
+        <div class="status-chip">
+          <span class="status-dot" id="status-dot"></span>
+          <span id="status-text">Otevřeno · zavírá v 19:00</span>
+        </div>
+      </div>
+
+      <div class="hero-cta reveal">
+        <a href="#menu" class="btn btn-primary">Prohlédnout menu</a>
+        <a href="https://www.google.com/maps/search/Moon+Tea+Bubble+Tea+Tyr%C5%A1ova+64+N%C3%A1chod" target="_blank" rel="noopener" class="btn btn-outline">Navigovat na mapě</a>
+      </div>
+    </div>
+
+    <div class="hero-floaters" aria-hidden="true">
+      <img src="images/bubbletea3.png" alt="" class="floater floater-a">
+      <img src="images/bubbletea_cat.png" alt="" class="floater floater-b">
+    </div>
+
+    <a href="#story" class="scroll-cue" aria-label="Posunout dolů">
+      <span></span>
+    </a>
+  </section>
+
+  <div class="phase-divider" aria-hidden="true">
+    <svg viewBox="0 0 40 40" class="phase phase-0"><circle cx="20" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+    <svg viewBox="0 0 40 40" class="phase phase-1"><path d="M20 12a8 8 0 0 1 0 16 5 5 0 0 0 0-16z" fill="currentColor"/><circle cx="20" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+    <svg viewBox="0 0 40 40" class="phase phase-2"><path d="M20 12a8 8 0 0 1 0 16z" fill="currentColor"/><circle cx="20" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+    <svg viewBox="0 0 40 40" class="phase phase-3"><circle cx="20" cy="20" r="8" fill="currentColor"/></svg>
+    <svg viewBox="0 0 40 40" class="phase phase-2"><path d="M20 12a8 8 0 0 1 0 16z" fill="currentColor"/><circle cx="20" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+    <svg viewBox="0 0 40 40" class="phase phase-1"><path d="M20 12a8 8 0 0 1 0 16 5 5 0 0 0 0-16z" fill="currentColor"/><circle cx="20" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+    <svg viewBox="0 0 40 40" class="phase phase-0"><circle cx="20" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>
+  </div>
+
+  <section class="story" id="story">
+    <div class="wrap story-grid">
+      <div class="story-photo reveal">
+        <img src="images/storeplace.jpg" alt="Interiér obchodu Moon Tea v Náchodě">
+      </div>
+      <div class="story-copy reveal">
+        <p class="eyebrow">Náš obchod</p>
+        <h2>Malé okénko. Velký výběr.</h2>
+        <p>Moon Tea není jen bubble tea stánek — je to obchod s potravinami, nápoji a drobným občerstvením v centru Náchoda. Bubble tea tu děláme poctivě a je to naše silná stránka, ale najdete u nás i vietnamskou kávu, bagety, limonády, snacky a další zboží z regálů.</p>
+        <div class="story-stats">
+          <div class="stat">
+            <span class="stat-num">25+</span>
+            <span class="stat-label">příchutí čajů a kávy</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">5,0</span>
+            <span class="stat-label">hodnocení na Google</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">6</span>
+            <span class="stat-label">druhů toppingů</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <p class="eyebrow center">Co u nás ochutnáte</p>
+      <h2 class="section-title center">Menu</h2>
+      <p class="section-sub center">Mléčné a ovocné čaje nabízíme ve dvou velikostech. Ceny jsou v korunách — aktuální nabídku vždy ověřte přímo u okénka.</p>
+
+      <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Kategorie menu">
+        <button class="menu-tab is-active" role="tab" aria-selected="true" data-target="milk">Mléčný čaj</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-target="fruit">Ovocný čaj</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-target="special">Sýr &amp; smoothie</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-target="coffee">Káva</button>
+        <button class="menu-tab" role="tab" aria-selected="false" data-target="topping">Toppingy</button>
+      </div>
+
+      <div class="menu-panels">
+
+        <div class="menu-panel is-active" id="milk" role="tabpanel">
+          <div class="menu-panel-head">
+            <h3>Mléčný čaj <span>· 0,7 l</span></h3>
+            <span class="size-legend">M / L</span>
+          </div>
+          <ul class="menu-list">
+            <li><span class="item-name">Klasický</span><span class="item-price">99 / 109 Kč</span></li>
+            <li><span class="item-name">Černý cukr</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Taro</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Matcha</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Jahoda</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Sakura</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Karamel</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Chocolate</span><span class="item-price">109 / 119 Kč</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="fruit" role="tabpanel">
+          <div class="menu-panel-head">
+            <h3>Ovocný čaj <span>· 0,7 l</span></h3>
+            <span class="size-legend">M / L</span>
+          </div>
+          <ul class="menu-list">
+            <li><span class="item-name">Pomeranč – citronová tráva</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Marakuja</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Broskev</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Liči – marakuja</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Liči – jahoda</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Borůvka</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Dračí ovoce</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Mango – ananas</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Jablko – zelený čaj</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Kiwi – jablko</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Meloun</span><span class="item-price">109 / 119 Kč</span></li>
+            <li><span class="item-name">Kumquat – med</span><span class="item-price">109 / 119 Kč</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="special" role="tabpanel">
+          <div class="menu-panel-head">
+            <h3>Sýrový &amp; smoothie čaj</h3>
+            <span class="size-legend">M / L</span>
+          </div>
+          <ul class="menu-list">
+            <li><span class="item-name">Matcha + krémový sýr</span><span class="item-price">119 / 129 Kč</span></li>
+            <li><span class="item-name">Jahoda + krémový sýr</span><span class="item-price">119 / 129 Kč</span></li>
+            <li><span class="item-name">Modrý květ + krémový sýr</span><span class="item-price">119 / 129 Kč</span></li>
+            <li><span class="item-name">Mango smoothie</span><span class="item-price">119 / 129 Kč</span></li>
+            <li><span class="item-name">Jahoda smoothie</span><span class="item-price">119 / 129 Kč</span></li>
+            <li><span class="item-name">Dračí ovoce smoothie</span><span class="item-price">119 / 129 Kč</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="coffee" role="tabpanel">
+          <div class="menu-panel-head">
+            <h3>Vietnamská &amp; teplá káva</h3>
+          </div>
+          <ul class="menu-list two-col">
+            <li><span class="item-name">Cà Phê Đen</span><span class="item-price">89 Kč</span></li>
+            <li><span class="item-name">Cà Phê Nâu <em>500 ml, s mlékem</em></span><span class="item-price">89 Kč</span></li>
+            <li><span class="item-name">Bạc Xỉu <em>500 ml</em></span><span class="item-price">99 Kč</span></li>
+            <li><span class="item-name">Vietnamská ledová káva <em>500 ml</em></span><span class="item-price">99 Kč</span></li>
+            <li><span class="item-name">Espresso</span><span class="item-price">49 Kč</span></li>
+            <li><span class="item-name">Lungo</span><span class="item-price">59 Kč</span></li>
+            <li><span class="item-name">Americano</span><span class="item-price">59 Kč</span></li>
+            <li><span class="item-name">Latte</span><span class="item-price">59 Kč</span></li>
+            <li><span class="item-name">Cappuccino</span><span class="item-price">69 Kč</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-panel" id="topping" role="tabpanel">
+          <div class="menu-panel-head">
+            <h3>Toppingy</h3>
+          </div>
+          <p class="topping-note">Jeden topping je ke každému nápoji zdarma. Každý další topping stojí <strong>+15 Kč</strong>.</p>
+          <ul class="menu-list two-col">
+            <li><span class="item-name">Tapiokové perly</span></li>
+            <li><span class="item-name">Popping boba</span></li>
+            <li><span class="item-name">Kokosové želé</span></li>
+            <li><span class="item-name">Aloe vera</span></li>
+            <li><span class="item-name">Pudink</span></li>
+            <li><span class="item-name">Krémový sýr</span></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery" id="gallery">
+    <div class="wrap">
+      <p class="eyebrow center">Naše fotky</p>
+      <h2 class="section-title center">Galerie</h2>
+      <p class="section-sub center">Klikněte na fotku pro zvětšení — uvidíte naše drinky, toppingy i obchod v plné velikosti.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="g-item reveal"><img src="images/bubbleteas.jpg" alt="Řada bubble tea kelímků Moon Tea"></figure>
+      <figure class="g-item reveal"><img src="images/toppings.jpg" alt="Čerstvě připravené tapiokové perly"></figure>
+      <figure class="g-item reveal"><img src="images/bubbletea2.jpg" alt="Bubble tea Moon Tea"></figure>
+      <figure class="g-item reveal"><img src="images/bubbletea4.jpg" alt="Bubble tea Moon Tea"></figure>
+      <figure class="g-item reveal"><img src="images/bubbletea5.jpg" alt="Bubble tea Moon Tea"></figure>
+      <figure class="g-item reveal"><img src="images/bubbletea6.jpg" alt="Bubble tea Moon Tea"></figure>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <p class="eyebrow center">14 recenzí · průměr 5,0</p>
+      <h2 class="section-title center">Co říkají zákazníci</h2>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <span class="stars-row" aria-hidden="true">★★★★★</span>
+          <p>„Opravdu dobré — určitě doporučuji. Spousta různých příchutí a všechno, co jsme ochutnali, bylo moc dobré. Těším se, až vyzkouším další.“</p>
+          <div class="reviewer">
+            <span class="reviewer-name">Sveta Shvanskaya</span>
+            <span class="reviewer-meta">Local Guide · 844 recenzí</span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <span class="stars-row" aria-hidden="true">★★★★★</span>
+          <p>„Ráda doporučuji — dobrá obsluha a velký výběr. Nejvíc mi chutná jahodová matcha, ale ochutnala jsem i mango verzi, která v menu ani nebyla.“</p>
+          <div class="reviewer">
+            <span class="reviewer-name">Michaela Horešovská</span>
+            <span class="reviewer-meta">Local Guide · 10 recenzí</span>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <span class="stars-row" aria-hidden="true">★★★★★</span>
+          <p>„Skvělý čaj s tapiokou, matcha, vietnamské bagety, káva a spousta dalšího — všechno na jednom místě. Moje oblíbená zastávka.“</p>
+          <div class="reviewer">
+            <span class="reviewer-name">Filip Macháně</span>
+            <span class="reviewer-meta">2 recenze</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="reviews-cta">
+        <a href="https://www.google.com/maps/search/Moon+Tea+Bubble+Tea+Tyr%C5%A1ova+64+N%C3%A1chod" target="_blank" rel="noopener">Všechny recenze na Google Maps →</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap visit-grid">
+      <div class="visit-info reveal">
+        <p class="eyebrow">Kde nás najdete</p>
+        <h2>Navštivte nás</h2>
+
+        <dl class="visit-list">
+          <div>
+            <dt>Adresa</dt>
+            <dd>Tyršova 64<br>547 01 Náchod 1<br>Česká republika</dd>
+          </div>
+          <div>
+            <dt>Telefon</dt>
+            <dd><a href="tel:+420773943883">+420 773 943 883</a></dd>
+          </div>
+          <div>
+            <dt>Otevírací doba</dt>
+            <dd>
+              <table class="hours-table">
+                <tr><th>Po–Pá</th><td>08:00 – 19:00</td></tr>
+                <tr><th>So–Ne</th><td>10:00 – 18:00</td></tr>
+              </table>
+            </dd>
+          </div>
+          <div>
+            <dt>Dnes</dt>
+            <dd id="hours-today">Zjišťuji…</dd>
+          </div>
+        </dl>
+
+        <div class="visit-actions">
+          <a href="https://www.google.com/maps/search/Moon+Tea+Bubble+Tea+Tyr%C5%A1ova+64+N%C3%A1chod" target="_blank" rel="noopener" class="btn btn-primary">Otevřít v Google Maps</a>
+          <a href="tel:+420773943883" class="btn btn-outline">Objednat po telefonu</a>
+        </div>
+
+        <div class="visit-social">
+          <a href="https://www.instagram.com/moontea_nachod" target="_blank" rel="noopener" aria-label="Moon Tea na Instagramu">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="2.5" width="19" height="19" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.facebook.com/Moonteanachod" target="_blank" rel="noopener" aria-label="Moon Tea na Facebooku">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M15 8.5h2V5h-2c-2.2 0-4 1.8-4 4v2H9v3.5h2V21h3.5v-6.5H17l.5-3.5h-3V9c0-.6.4-1 1-1z" fill="currentColor"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@moon.bubble.tea.nachod" target="_blank" rel="noopener" aria-label="Moon Tea na TikToku">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M16.5 3c.4 2.2 1.8 3.6 4 3.9v2.8c-1.5 0-2.8-.4-4-1.2v6.7c0 3.2-2.3 5.5-5.5 5.5-3 0-5.5-2.3-5.5-5.5S8 9.7 11 9.7c.4 0 .8 0 1.1.1v2.9c-.3-.1-.7-.2-1.1-.2-1.5 0-2.7 1.2-2.7 2.7S9.5 18 11 18s2.8-1.1 2.8-2.9V3h2.7z" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="visit-map reveal">
+        <iframe
+          title="Moon Tea na Google Maps"
+          src="https://www.google.com/maps?q=Moon+Tea+Bubble+Tea+Tyr%C5%A1ova+64+N%C3%A1chod&hl=cs&z=17&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="images/logo.png" alt="Moon Tea logo" class="brand-mark">
+      <span>Moon&nbsp;Tea</span>
+    </div>
+    <p class="footer-tag">Bubble tea · káva · potraviny · Tyršova 64, Náchod</p>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/moontea_nachod" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/Moonteanachod" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.tiktok.com/@moon.bubble.tea.nachod" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <p class="footer-copy">© <span id="year"></span> Moon Tea, Náchod. Menu a ceny se mohou v obchodě lišit.</p>
+    <div class="footer-legal">
+      <a href="obchodni_podminky.html">Obchodní podmínky</a>
+      <span class="footer-legal-dot" aria-hidden="true">·</span>
+      <a href="zasady_ochrany_osobnich_udaju.html">Zásady ochrany osobních údajů</a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Zavřít">&times;</button>
+  <img src="" alt="" id="lightbox-img">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
