@@ -571,7 +571,7 @@ body.at-hero .stars{ opacity: 1; }
 }
 
 /* gallery */
-.gallery{ padding: 0 0 120px; background: var(--cream); position:relative; z-index:1;}
+.gallery{ padding: 0 0 120px; background: var(--cream); z-index:1;}
 .gallery .wrap{ margin-bottom: 2.6rem; }
 .gallery-grid{
   max-width: 1160px;
@@ -802,6 +802,83 @@ body.at-hero .stars{ opacity: 1; }
   border-radius: var(--radius-sm);
   font-size: .85rem;
   color: rgba(26,46,22,0.75);
+}
+
+/* leaf divider — story → menu */
+.leaf-divider{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 12px 28px;
+  background: var(--cream);
+  position: relative;
+  z-index: 1;
+}
+.leaf-line{
+  flex: 1;
+  max-width: 340px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(74,122,58,0.25), transparent);
+}
+.leaf-divider .leaf-line:first-child{
+  background: linear-gradient(to left, transparent, rgba(74,122,58,0.25), transparent);
+}
+.leaf-icon{
+  width: 44px;
+  height: 26px;
+  color: var(--leaf);
+  opacity: 0.55;
+  flex: none;
+}
+
+/* bubble divider — menu → gallery */
+.bubble-divider{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 14px 28px;
+  background: var(--cream);
+  position: relative;
+  z-index: 1;
+}
+.bubble-line{
+  flex: 1;
+  max-width: 340px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(74,122,58,0.22), transparent);
+}
+.bubble-divider .bubble-line:first-child{
+  background: linear-gradient(to left, transparent, rgba(74,122,58,0.22), transparent);
+}
+.bubble-dots{
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+}
+.bdot{
+  display: block;
+  border-radius: 50%;
+  background: var(--leaf);
+  opacity: 0.45;
+}
+.bdot-sm{ width: 5px; height: 5px; }
+.bdot-md{ width: 8px; height: 8px; opacity: 0.55; }
+.bdot-lg{ width: 12px; height: 12px; opacity: 0.65; }
+
+/* wave dividers between sections that swap dark/light backgrounds */
+.section-wave{
+  position: absolute;
+  left: 0; right: 0; bottom: -1px;
+  line-height: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+.section-wave svg{ display:block; width:100%; height: 64px; }
+@media (max-width: 700px){
+  .section-wave svg{ height: 34px; }
 }
 
 /* footer */
